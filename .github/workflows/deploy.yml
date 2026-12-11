@@ -22,7 +22,7 @@ jobs:
         run: |
           rm -rf _site
           mkdir _site
-          unzip -q Mutalea-Quran-site-v80.zip -d _site
+          unzip -q Mutalea-Quran-site-v84.zip -d _site
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
